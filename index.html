@@ -1,0 +1,260 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kamanda Care propose des soins naturels inspirés des traditions africaines pour hydrater, purifier et révéler la beauté naturelle de chaque peau.">
+  <title>Kamanda Care | Soins naturels</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="cript.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#accueil" aria-label="Kamanda Care - Accueil">
+      <img src="images/logo.png" alt="Logo Kamanda Care">
+    </a>
+
+    <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="site-nav" aria-label="Navigation principale">
+      <a href="#accueil">Accueil</a>
+      <a href="#apropos">À propos</a>
+      <a href="#soins">Nos soins</a>
+      <a href="#paiement">Paiement</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="cart-toggle" type="button" aria-label="Ouvrir le panier" aria-expanded="false">
+      Panier
+      <span class="cart-count">0</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero section" id="accueil">
+      <div class="hero-content">
+        <p class="eyebrow">Soins naturels africains</p>
+        <h1>Révélez votre beauté naturelle</h1>
+        <p class="hero-copy">
+          Des formules douces, inspirées des traditions africaines, pensées pour nourrir la peau et sublimer votre éclat au quotidien.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#soins">Découvrir nos soins</a>
+          <a class="btn btn-secondary" href="https://wa.me/22383837000?text=Bonjour%20Kamanda%20Care%2C%20je%20souhaite%20avoir%20des%20informations" target="_blank" rel="noopener">Commander sur WhatsApp</a>
+        </div>
+        <div class="hero-highlights" aria-label="Points forts Kamanda Care">
+          <span>100% naturel</span>
+          <span>Fabrication artisanale</span>
+          <span>Éclat de la peau</span>
+        </div>
+      </div>
+
+      <div class="hero-media hero-slider" aria-label="Galerie Kamanda Care">
+        <div class="hero-slides">
+          <figure class="hero-slide is-active">
+            <img src="images/hero-slide-equipe.png" alt="Équipe Kamanda Care avec les coffrets de soins">
+            <figcaption>Coffrets naturels</figcaption>
+          </figure>
+          <figure class="hero-slide">
+            <img src="images/hero-slide-glow.png" alt="Modèle présentant plusieurs soins Kamanda Glow">
+            <figcaption>Routine éclat</figcaption>
+          </figure>
+          <figure class="hero-slide">
+            <img src="images/hero-slide-soin-eau.png" alt="Soin du visage avec eau et peau lumineuse">
+            <figcaption>Peau fraîche</figcaption>
+          </figure>
+          <figure class="hero-slide">
+            <img src="images/hero-slide-coffret.png" alt="Coffret Kamanda Care ouvert avec produits naturels">
+            <figcaption>Coffret premium</figcaption>
+          </figure>
+        </div>
+
+        <div class="hero-slider-controls" aria-label="Contrôles du diaporama">
+          <button class="hero-slider-button" type="button" data-slider-action="prev" aria-label="Image précédente">‹</button>
+          <div class="hero-slider-dots" aria-label="Choisir une image">
+            <button class="is-active" type="button" data-slide-index="0" aria-label="Afficher l’image 1"></button>
+            <button type="button" data-slide-index="1" aria-label="Afficher l’image 2"></button>
+            <button type="button" data-slide-index="2" aria-label="Afficher l’image 3"></button>
+            <button type="button" data-slide-index="3" aria-label="Afficher l’image 4"></button>
+          </div>
+          <button class="hero-slider-button" type="button" data-slider-action="next" aria-label="Image suivante">›</button>
+        </div>
+
+        <div class="hero-badge">
+          <strong>Kamanda Care</strong>
+          <span>Routine naturelle</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="products section" id="soins">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Boutique</p>
+        <h2>Nos produits</h2>
+        <p>Choisissez votre soin et commandez directement par WhatsApp.</p>
+      </div>
+
+      <div class="product-grid">
+        <article class="product-card reveal" data-id="huile-naturelle" data-name="Huile Naturelle" data-price="7500">
+          <img src="images/hero.jpg" alt="Huile naturelle Kamanda Care">
+          <div class="product-info">
+            <h3>Huile Naturelle</h3>
+            <p>Hydrate, nourrit et apporte du confort aux peaux sèches.</p>
+            <strong>7 500 FCFA</strong>
+            <button class="btn btn-card add-to-cart" type="button">Ajouter au panier</button>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-id="creme-bio" data-name="Crème Bio" data-price="8500">
+          <img src="images/hero.jpg" alt="Crème bio Kamanda Care">
+          <div class="product-info">
+            <h3>Crème Bio</h3>
+            <p>Apporte éclat, douceur et souplesse à la peau.</p>
+            <strong>8 500 FCFA</strong>
+            <button class="btn btn-card add-to-cart" type="button">Ajouter au panier</button>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-id="savon-naturel" data-name="Savon Naturel" data-price="3500">
+          <img src="images/hero.jpg" alt="Savon naturel Kamanda Care">
+          <div class="product-info">
+            <h3>Savon Naturel</h3>
+            <p>Nettoie et purifie la peau tout en respectant son équilibre.</p>
+            <strong>3 500 FCFA</strong>
+            <button class="btn btn-card add-to-cart" type="button">Ajouter au panier</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about section" id="apropos">
+      <div class="about-text reveal">
+        <p class="eyebrow">Notre histoire</p>
+        <h2>La nature prend soin de vous</h2>
+        <p>
+          Kamanda Care est une marque de soins naturels inspirée des traditions africaines. Nos produits sont conçus pour hydrater, purifier et révéler la beauté naturelle de chaque peau.
+        </p>
+        <a class="btn btn-primary" href="#contact">Nous contacter</a>
+      </div>
+
+      <div class="about-card reveal">
+        <img src="images/logo.png" alt="Logo et identité Kamanda Care">
+      </div>
+    </section>
+
+    <section class="payment section" id="paiement">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Simple et rapide</p>
+        <h2>Modes de paiement</h2>
+      </div>
+
+      <div class="payment-grid" role="group" aria-label="Choisir un mode de paiement">
+        <button class="payment-card reveal is-selected" type="button" data-payment="Orange Money" aria-pressed="true">
+          <img src="images/orange-money.png" alt="">
+          <h3>Orange Money</h3>
+          <span>Sélectionné</span>
+        </button>
+
+        <button class="payment-card reveal" type="button" data-payment="Wave" aria-pressed="false">
+          <img src="images/wave.webp" alt="">
+          <h3>Wave</h3>
+          <span>Choisir</span>
+        </button>
+
+        <button class="payment-card reveal" type="button" data-payment="Carte bancaire" aria-pressed="false">
+          <img src="images/card-payment.svg" alt="">
+          <h3>Carte bancaire</h3>
+          <span>Choisir</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="location section" id="localisation">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Bamako</p>
+        <h2>Notre localisation</h2>
+      </div>
+      <iframe
+        title="Localisation Kamanda Care à ACI 2000, Bamako"
+        src="https://maps.google.com/maps?q=ACI%202000%20Bamako&t=&z=15&ie=UTF8&iwloc=&output=embed"
+        loading="lazy"
+        allowfullscreen>
+      </iframe>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Écrivez-nous</p>
+        <h2>Contactez-nous</h2>
+      </div>
+
+      <form class="contact-form reveal">
+        <input type="text" name="name" placeholder="Votre nom" autocomplete="name" required>
+        <input type="email" name="email" placeholder="Votre email" autocomplete="email" required>
+        <textarea name="message" placeholder="Votre message" required></textarea>
+        <button class="btn btn-primary" type="submit">Envoyer sur WhatsApp</button>
+      </form>
+    </section>
+  </main>
+
+  <aside class="cart-panel" aria-label="Panier" aria-hidden="true">
+    <div class="cart-panel-header">
+      <div>
+        <p class="eyebrow">Votre commande</p>
+        <h2>Panier</h2>
+      </div>
+      <button class="cart-close" type="button" aria-label="Fermer le panier">×</button>
+    </div>
+
+    <div class="cart-items">
+      <p class="cart-empty">Votre panier est vide.</p>
+    </div>
+
+    <div class="cart-summary">
+      <div class="cart-payment-row">
+        <span>Paiement</span>
+        <strong class="selected-payment">Orange Money</strong>
+      </div>
+      <div class="cart-total-row">
+        <span>Total</span>
+        <strong class="cart-total">0 FCFA</strong>
+      </div>
+      <button class="btn btn-primary checkout-button" type="button" disabled>Commander sur WhatsApp</button>
+      <button class="clear-cart" type="button" disabled>Vider le panier</button>
+    </div>
+  </aside>
+
+  <div class="cart-overlay" hidden></div>
+
+  <footer>
+    <img src="images/logo.png" alt="Kamanda Care">
+    <h2>Kamanda Care</h2>
+    <p>La beauté naturelle inspirée des traditions africaines.</p>
+
+    <div class="socials">
+      <a href="https://www.instagram.com/kamanda.2000?igsh=Zm5kMXN1YmRtaTd5&utm_source=qr" target="_blank" rel="noopener" aria-label="Instagram Kamanda Care">
+        <img src="images/instagram.svg" alt="">
+      </a>
+      <a href="https://www.tiktok.com/@kamandacare?_r=1&_t=ZS-95umO9poHx4" target="_blank" rel="noopener" aria-label="TikTok Kamanda Care">
+        <img src="images/tiktok.svg" alt="">
+      </a>
+      <a href="https://snapchat.com/t/jEfQosVw" target="_blank" rel="noopener" aria-label="Snapchat Kamanda Care">
+        <img src="images/snapchat.svg" alt="">
+      </a>
+    </div>
+
+    <p class="copy">© 2026 Kamanda Care - Tous droits réservés.</p>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/22383837000" target="_blank" rel="noopener" aria-label="Contacter Kamanda Care sur WhatsApp">💬</a>
+</body>
+</html>
+
+
+
+
+

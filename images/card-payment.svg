@@ -1,0 +1,15 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 64" role="img" aria-label="Carte bancaire">
+  <defs>
+    <linearGradient id="cardGradient" x1="0" x2="96" y1="64" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#17351f"/>
+      <stop offset="0.55" stop-color="#2f6b46"/>
+      <stop offset="1" stop-color="#d89b22"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="8" width="88" height="48" rx="10" fill="url(#cardGradient)"/>
+  <rect x="4" y="18" width="88" height="9" fill="rgba(255,255,255,0.24)"/>
+  <rect x="16" y="36" width="24" height="6" rx="3" fill="#fff8ef"/>
+  <rect x="16" y="46" width="38" height="4" rx="2" fill="rgba(255,248,239,0.75)"/>
+  <circle cx="68" cy="42" r="8" fill="rgba(255,248,239,0.84)"/>
+  <circle cx="78" cy="42" r="8" fill="rgba(216,155,34,0.84)"/>
+</svg>
